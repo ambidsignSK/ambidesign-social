@@ -766,5 +766,21 @@
       "ok": true,
       "url": "https://www.instagram.com/reel/DgSvjD-Bltg/"
     }
+  },
+  "2026-11-30_12-00_post-ai-chatbot": {
+    "facebook": {
+      "at": "2026-11-30T11:01:02.931034+00:00",
+      "attempts": 1,
+      "id": "377022798835905_122233346192494366",
+      "ok": true,
+      "url": "https://facebook.com/377022798835905_122233346192494366"
+    },
+    "instagram": {
+      "at": "2026-11-30T11:01:13.340062+00:00",
+      "attempts": 1,
+      "id": "17910665160405184",
+      "ok": true,
+      "url": "https://www.instagram.com/p/DgXP76UDB4y/"
+    }
   }
 }

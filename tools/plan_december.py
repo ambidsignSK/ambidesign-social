@@ -77,6 +77,8 @@ Potiahnite doprava 👉 pri každom období je, kedy začať.
 
 Ktoré obdobie je pre vašu firmu najsilnejšie? 👇
 
+👉 Kampaň na rok 2027 vám pripravíme: https://ambidesign.eu
+
 #marketing #planovanie #reklama """ + HT),
  R(12, "seo-alebo-reklama", ("SEO", "alebo", "reklama?", "Kam dať peniaze,\nkeď chcete zákazníkov z Google"),
    ["magnifier", "chart_up", "target"],
@@ -189,6 +191,8 @@ Potiahnite doprava 👉 pri každom bode je, čo presne pozrieť.
 📌 Uložte si to a prejdite ešte pred Silvestrom.
 
 Kedy ste naposledy kontrolovali svoj web? 👇
+
+👉 Kontrolu webu spravíme za vás: https://ambidesign.eu
 
 #webstranka #wordpress #udrzbawebu """ + HT),
  # ---------------- TÝŽDEŇ 3 (22.–28.12.): AI a rozhodnutia na nový rok

@@ -782,5 +782,21 @@
       "ok": true,
       "url": "https://www.instagram.com/p/DgXP76UDB4y/"
     }
+  },
+  "2026-12-07_20-00_story-stihnete-vianoce": {
+    "facebook": {
+      "at": "2026-12-07T19:01:09.946712+00:00",
+      "attempts": 1,
+      "id": "1683564540127233",
+      "ok": true,
+      "url": "https://facebook.com/1683564540127233"
+    },
+    "instagram": {
+      "at": "2026-12-07T19:01:19.153541+00:00",
+      "attempts": 1,
+      "id": "18110955886973471",
+      "ok": true,
+      "url": "https://www.instagram.com/stories/ambidsign/4047084346264303797"
+    }
   }
 }

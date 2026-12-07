@@ -798,5 +798,21 @@
       "ok": true,
       "url": "https://www.instagram.com/stories/ambidsign/4047084346264303797"
     }
+  },
+  "2026-12-07_20-30_reel-vianocna-kampan": {
+    "facebook": {
+      "at": "2026-12-07T19:33:45.608958+00:00",
+      "attempts": 1,
+      "id": "122234192786494366",
+      "ok": true,
+      "url": "https://facebook.com/122234192786494366"
+    },
+    "instagram": {
+      "at": "2026-12-07T19:35:19.448848+00:00",
+      "attempts": 1,
+      "id": "18139308397737821",
+      "ok": true,
+      "url": "https://www.instagram.com/reel/DgqMRupiUjW/"
+    }
   }
 }

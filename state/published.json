@@ -846,5 +846,21 @@
       "ok": true,
       "url": "https://www.instagram.com/reel/DgvETDtBWWL/"
     }
+  },
+  "2026-12-10_18-00_reel-zablokovany-ucet": {
+    "facebook": {
+      "at": "2026-12-10T17:01:07.746131+00:00",
+      "attempts": 1,
+      "id": "122234484902494366",
+      "ok": true,
+      "url": "https://facebook.com/122234484902494366"
+    },
+    "instagram": {
+      "at": "2026-12-10T17:02:29.960848+00:00",
+      "attempts": 1,
+      "id": "17978758962171917",
+      "ok": true,
+      "url": "https://www.instagram.com/reel/DgxpJKDyTkM/"
+    }
   }
 }

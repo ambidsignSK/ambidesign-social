@@ -862,5 +862,21 @@
       "ok": true,
       "url": "https://www.instagram.com/reel/DgxpJKDyTkM/"
     }
+  },
+  "2026-12-11_12-00_karusel-kalendar-2027": {
+    "facebook": {
+      "at": "2026-12-11T11:01:18.816557+00:00",
+      "attempts": 1,
+      "id": "377022798835905_122234559062494366",
+      "ok": true,
+      "url": "https://facebook.com/377022798835905_122234559062494366"
+    },
+    "instagram": {
+      "at": "2026-12-11T11:02:00.756318+00:00",
+      "attempts": 1,
+      "id": "18127754101933218",
+      "ok": true,
+      "url": "https://www.instagram.com/p/DgzkxMjjDbC/"
+    }
   }
 }

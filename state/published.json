@@ -878,5 +878,21 @@
       "ok": true,
       "url": "https://www.instagram.com/p/DgzkxMjjDbC/"
     }
+  },
+  "2026-12-12_18-00_reel-seo-alebo-reklama": {
+    "facebook": {
+      "at": "2026-12-12T17:01:06.627067+00:00",
+      "attempts": 1,
+      "id": "122234712908494366",
+      "ok": true,
+      "url": "https://facebook.com/122234712908494366"
+    },
+    "instagram": {
+      "at": "2026-12-12T17:01:52.201221+00:00",
+      "attempts": 1,
+      "id": "18151091260569956",
+      "ok": true,
+      "url": "https://www.instagram.com/reel/Dg2yrxBtZ62/"
+    }
   }
 }

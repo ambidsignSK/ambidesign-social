@@ -910,5 +910,21 @@
       "ok": true,
       "url": "https://www.instagram.com/stories/ambidsign/4051161165660439033"
     }
+  },
+  "2026-12-14_18-00_reel-instagram-alebo-facebook": {
+    "facebook": {
+      "at": "2026-12-14T17:01:17.912580+00:00",
+      "attempts": 1,
+      "id": "122234941514494366",
+      "ok": true,
+      "url": "https://facebook.com/122234941514494366"
+    },
+    "instagram": {
+      "at": "2026-12-14T17:02:23.868144+00:00",
+      "attempts": 1,
+      "id": "18136564373495134",
+      "ok": true,
+      "url": "https://www.instagram.com/reel/Dg78VX1sMS5/"
+    }
   }
 }

@@ -926,5 +926,21 @@
       "ok": true,
       "url": "https://www.instagram.com/reel/Dg78VX1sMS5/"
     }
+  },
+  "2026-12-15_18-00_reel-tiktok": {
+    "facebook": {
+      "at": "2026-12-15T17:00:49.585661+00:00",
+      "attempts": 1,
+      "id": "122235047480494366",
+      "ok": true,
+      "url": "https://facebook.com/122235047480494366"
+    },
+    "instagram": {
+      "at": "2026-12-15T17:01:32.620008+00:00",
+      "attempts": 1,
+      "id": "18422351239081894",
+      "ok": true,
+      "url": "https://www.instagram.com/reel/Dg-hCTezGOI/"
+    }
   }
 }

@@ -942,5 +942,21 @@
       "ok": true,
       "url": "https://www.instagram.com/reel/Dg-hCTezGOI/"
     }
+  },
+  "2026-12-16_18-00_reel-konverzie-nefunguju": {
+    "facebook": {
+      "at": "2026-12-16T17:00:49.353338+00:00",
+      "attempts": 1,
+      "id": "122235146960494366",
+      "ok": true,
+      "url": "https://facebook.com/122235146960494366"
+    },
+    "instagram": {
+      "at": "2026-12-16T17:01:35.180848+00:00",
+      "attempts": 1,
+      "id": "18122636537006247",
+      "ok": true,
+      "url": "https://www.instagram.com/reel/DhBF1R-QqJo/"
+    }
   }
 }

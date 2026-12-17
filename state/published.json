@@ -958,5 +958,21 @@
       "ok": true,
       "url": "https://www.instagram.com/reel/DhBF1R-QqJo/"
     }
+  },
+  "2026-12-17_12-00_karusel-cookie-lista": {
+    "facebook": {
+      "at": "2026-12-17T11:00:50.849449+00:00",
+      "attempts": 1,
+      "id": "377022798835905_122235222302494366",
+      "ok": true,
+      "url": "https://facebook.com/377022798835905_122235222302494366"
+    },
+    "instagram": {
+      "at": "2026-12-17T11:01:33.675040+00:00",
+      "attempts": 1,
+      "id": "17999845725021530",
+      "ok": true,
+      "url": "https://www.instagram.com/p/DhDBfC4IXIU/"
+    }
   }
 }

@@ -974,5 +974,21 @@
       "ok": true,
       "url": "https://www.instagram.com/p/DhDBfC4IXIU/"
     }
+  },
+  "2026-12-18_18-00_reel-chatgpt-alebo-gemini": {
+    "facebook": {
+      "at": "2026-12-18T17:00:53.761305+00:00",
+      "attempts": 1,
+      "id": "122235350978494366",
+      "ok": true,
+      "url": "https://facebook.com/122235350978494366"
+    },
+    "instagram": {
+      "at": "2026-12-18T17:02:33.868493+00:00",
+      "attempts": 1,
+      "id": "17999121285117034",
+      "ok": true,
+      "url": "https://www.instagram.com/reel/DhGPbrVT5Tz/"
+    }
   }
 }

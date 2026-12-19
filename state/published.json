@@ -990,5 +990,21 @@
       "ok": true,
       "url": "https://www.instagram.com/reel/DhGPbrVT5Tz/"
     }
+  },
+  "2026-12-19_11-00_story-zakaznici": {
+    "facebook": {
+      "at": "2026-12-19T10:00:43.407802+00:00",
+      "attempts": 1,
+      "id": "1203849145508787",
+      "ok": true,
+      "url": "https://facebook.com/1203849145508787"
+    },
+    "instagram": {
+      "at": "2026-12-19T10:00:53.793078+00:00",
+      "attempts": 1,
+      "id": "18423940798087180",
+      "ok": true,
+      "url": "https://www.instagram.com/stories/ambidsign/4055509645128518613"
+    }
   }
 }

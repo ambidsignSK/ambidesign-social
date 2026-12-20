@@ -1006,5 +1006,21 @@
       "ok": true,
       "url": "https://www.instagram.com/stories/ambidsign/4055509645128518613"
     }
+  },
+  "2026-12-20_18-00_reel-google-mapy": {
+    "facebook": {
+      "at": "2026-12-20T17:00:49.148762+00:00",
+      "attempts": 1,
+      "id": "122235553238494366",
+      "ok": true,
+      "url": "https://facebook.com/122235553238494366"
+    },
+    "instagram": {
+      "at": "2026-12-20T17:01:46.418595+00:00",
+      "attempts": 1,
+      "id": "18086175014381476",
+      "ok": true,
+      "url": "https://www.instagram.com/reel/DhLZAt1Jp5Z/"
+    }
   }
 }

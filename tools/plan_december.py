@@ -210,7 +210,7 @@ Vo videu je za 30 sekúnd všetko, čo potrebujete vedieť. A tu je postup, ktor
 ✅ Skontrolujte, či pluginy a šablóna podporujú PHP 8.3 alebo 8.4
 ✅ Prepnite verziu v hostingu a otestujte formuláre, košík a platby
 
-👉 Nechcete to riešiť sami? Prechod urobíme za vás: https://ambidesign.eu
+👉 Nechcete to riešiť sami? Prechod urobíme za vás: https://ambidesign.eu/#kontakt
 
 Na akej verzii PHP beží váš web? Napíšte do komentára 👇
 
@@ -227,7 +227,7 @@ Za jediný rok našli 11 334 nových zraniteľností. Väčšina sa skrýva v do
 2️⃣ Nepoužívané pluginy nielen vypnite, ale zmažte
 3️⃣ Plugin, ktorý autor roky neaktualizoval, nahraďte iným
 
-👉 Skontrolujeme vaše pluginy aj PHP a bezpečne ich zaktualizujeme: https://ambidesign.eu
+👉 Skontrolujeme vaše pluginy aj PHP a bezpečne ich zaktualizujeme: https://ambidesign.eu/#kontakt
 
 Koľko pluginov máte na webe? Tipnite si a potom to skontrolujte 👇
 
@@ -246,7 +246,7 @@ Kde to nájdete:
 
 Ak tam vidíte 8.2 alebo nižšie číslo, je čas na aktualizáciu. Vo videu je celý postup.
 
-👉 Chcete to mať z krku? Skontrolujeme a prepneme to za vás: https://ambidesign.eu
+👉 Chcete to mať z krku? Skontrolujeme a prepneme to za vás: https://ambidesign.eu/#kontakt
 
 Akú verziu ste našli? Napíšte číslo do komentára 👇
 
@@ -263,7 +263,7 @@ Ako to skrátiť z dní na minúty:
 🛡️ Používajte firewall (WAF) priamo na hostingu alebo cez plugin
 💾 Majte zálohu, ktorú viete obnoviť za pár minút
 
-👉 Skontrolujeme, ako je na tom váš web: https://ambidesign.eu
+👉 Skontrolujeme, ako je na tom váš web: https://ambidesign.eu/#kontakt
 
 Aktualizujete web hneď, alebo raz za čas? 👇
 
@@ -283,7 +283,7 @@ Bezpečná aktualizácia v 3 krokoch:
 
 Platí to aj pre prechod z PHP 8.2 na novšiu verziu, ktorý treba stihnúť do 31.12.
 
-👉 Aktualizáciu a zálohy vám radi spravíme: https://ambidesign.eu
+👉 Aktualizáciu a zálohy vám radi spravíme: https://ambidesign.eu/#kontakt
 
 Kedy ste naposledy zálohovali web? 👇
 
@@ -297,7 +297,7 @@ Za každý projekt, každú otázku v komentároch aj každé zdieľanie. Do nov
 
 Čo by ste chceli, aby sme v roku 2027 vysvetlili? Napíšte do komentára 👇
 
-👉 ambidesign.eu
+👉 Napíšte nám, čo chystáte v roku 2027: https://ambidesign.eu/#kontakt
 
 #ambidesign #dakujeme #2027 """ + HT),
  R(30, "kto-sa-stara-o-web", ("Kto", "sa stará", "o web?", "Ak neviete odpovedať,\nnestará sa nikto."),
@@ -312,7 +312,7 @@ Webstránku si väčšina firiem dá spraviť raz a potom na ňu roky nesiahne. 
 💾 Automatické zálohy mimo hostingu
 🛡️ Kontrola bezpečnosti a funkčnosti formulárov
 
-👉 Správu webu prevezmeme za vás, od 59 € mesačne: https://ambidesign.eu
+👉 Správu webu prevezmeme za vás, od 59 € mesačne: https://ambidesign.eu/#kontakt
 
 Kto sa stará o váš web? Vy, agentúra, alebo nikto? 👇
 
@@ -330,7 +330,7 @@ Ak ste prechod nestihli, nepanikárte. Web zajtra nespadne. Ale s každým týž
 2️⃣ Zálohujte web a databázu
 3️⃣ Prejdite na PHP 8.4 a otestujte web
 
-👉 Prechod na PHP 8.4 vám urobíme v januári: https://ambidesign.eu
+👉 Prechod na PHP 8.4 vám urobíme v januári: https://ambidesign.eu/#kontakt
 
 Šťastný a bezpečný nový rok 2027! 🥂 Stihli ste to? 👇
 

@@ -1,0 +1,13 @@
+{
+  "publish_at": "2026-12-22T18:00:00+01:00",
+  "type": "reel",
+  "networks": [
+    "facebook",
+    "instagram"
+  ],
+  "caption": "Ak váš web beží na PHP 8.2, o 9 dní prestane dostávať bezpečnostné záplaty. Oficiálna podpora PHP 8.2 končí 31. decembra 2026.\n\nWeb 1. januára nespadne. Práve to je ten problém: navonok bude všetko vyzerať v poriadku, ale každá nová diera v PHP 8.2 už ostane otvorená. Navždy.\n\nVo videu je za 30 sekúnd všetko, čo potrebujete vedieť. A tu je postup, ktorý stihnete ešte tento týždeň:\n✅ Zistite verziu PHP (v administrácii hostingu alebo vo WordPresse v Nástroje → Stav webu)\n✅ Urobte zálohu webu aj databázy\n✅ Skontrolujte, či pluginy a šablóna podporujú PHP 8.3 alebo 8.4\n✅ Prepnite verziu v hostingu a otestujte formuláre, košík a platby\n\n👉 Nechcete to riešiť sami? Prechod urobíme za vás: https://ambidesign.eu\n\nNa akej verzii PHP beží váš web? Napíšte do komentára 👇\n\n#php #wordpress #bezpecnostwebu #webstranka #hosting #malefirmy #podnikanie #slovensko",
+  "media": [
+    "reel.mp4"
+  ],
+  "cover_ms": 1000
+}

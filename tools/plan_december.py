@@ -195,71 +195,99 @@ Kedy ste naposledy kontrolovali svoj web? 👇
 👉 Kontrolu webu spravíme za vás: https://ambidesign.eu
 
 #webstranka #wordpress #udrzbawebu """ + HT),
- # ---------------- TÝŽDEŇ 3 (22.–28.12.): AI a rozhodnutia na nový rok
- R(22, "ai-prehlady", ("AI prehľady", "v Google", "a váš web", "Čo robia s návštevnosťou\na ako sa prispôsobiť"),
-   ["magnifier", "chat", "chart_up"],
-   [L("Google odpovie", "priamo vo výsledkoch."), L("Menej klikov", "na jednoduché otázky."), L("Vyhrávajú weby", "s odborným obsahom.")],
-   """Google čoraz častejšie odpovedá sám, priamo nad výsledkami. 🤖
+ # ---------------- TÝŽDEŇ 3 (22.–28.12.): bezpečnosť webu, pluginy, PHP 8.2 končí 31.12.
+ R(22, "php-82-konci", ("PHP 8.2", "končí", "31.12.", "Od januára bez\nbezpečnostných záplat."),
+   ["calendar", "warning", "magnifier", "plugins", "server_php", "shield"],
+   [L("31. decembra končí", "podpora PHP 8.2."), L("Od januára žiadne", "bezpečnostné záplaty."), L("Nová diera v PHP 8.2?", "Už ju nikto neopraví."),
+    L("Staré pluginy nemusia", "zvládnuť PHP 8.4."), L("Záloha → test →", "prechod na PHP 8.4."), L("Prechod urobíme za vás", "ešte pred Silvestrom.")],
+   """Ak váš web beží na PHP 8.2, o 9 dní prestane dostávať bezpečnostné záplaty. Oficiálna podpora PHP 8.2 končí 31. decembra 2026.
 
-Pri jednoduchých otázkach preto ľudia menej klikajú na weby. Vyhrávajú tie, ktoré majú odborný obsah, skúsenosti a jasné informácie o firme.
+Web 1. januára nespadne. Práve to je ten problém: navonok bude všetko vyzerať v poriadku, ale každá nová diera v PHP 8.2 už ostane otvorená. Navždy.
 
-📌 Čo to znamená pre vaše SEO: ambidesign.eu/blog/ai-vyhladavanie-a-seo
+Vo videu je za 30 sekúnd všetko, čo potrebujete vedieť. A tu je postup, ktorý stihnete ešte tento týždeň:
+✅ Zistite verziu PHP (v administrácii hostingu alebo vo WordPresse v Nástroje → Stav webu)
+✅ Urobte zálohu webu aj databázy
+✅ Skontrolujte, či pluginy a šablóna podporujú PHP 8.3 alebo 8.4
+✅ Prepnite verziu v hostingu a otestujte formuláre, košík a platby
 
-Všimli ste si pokles návštev z Google? 👇
+👉 Nechcete to riešiť sami? Prechod urobíme za vás: https://ambidesign.eu
 
-#seo #aivyhladavanie #google """ + HT),
- R(23, "agentura-alebo-freelancer", ("Agentúra", "alebo", "freelancer?", "Komu zveriť marketing\nmalej firmy"),
-   ["audience", "target", "stars"],
-   [L("Freelancer:", "nižšia cena, jeden človek."), L("Agentúra:", "viac ľudí, vyššia cena."), L("Pýtajte sa na", "výsledky, nie na veľkosť.")],
-   """Agentúra alebo freelancer? 🤝
+Na akej verzii PHP beží váš web? Napíšte do komentára 👇
 
-Freelancer býva lacnejší a flexibilnejší, agentúra pokryje viac oblastí naraz. Rozhodujúce však nie je, koľko ľudí na vás pracuje, ale či vám vie ukázať výsledky a vysvetliť čísla.
+#php #wordpress #bezpecnostwebu #webstranka #hosting """ + HT),
+ R(23, "91-percent-pluginy", ("91 % dier", "je v", "pluginoch", "Nie vo WordPresse, ale\nv doplnkoch, ktoré ste pridali."),
+   ["plugins", "warning", "update"],
+   [L("V roku 2025 našli", "11 334 nových dier."), L("91 % z nich", "bolo v pluginoch."), L("Aktualizujte ich", "a nepoužívané zmažte.")],
+   """91 % bezpečnostných dier vo WordPresse nie je v samotnom WordPresse, ale v pluginoch. Ukazujú to dáta Patchstack za rok 2025.
 
-👉 ambidesign.eu
+Za jediný rok našli 11 334 nových zraniteľností. Väčšina sa skrýva v doplnkoch, ktoré si človek raz nainštaluje a potom na ne zabudne. Kontaktný formulár, slider, galéria z roku 2021…
 
-S kým spolupracujete vy? 👇
+Čo s tým? Stačia 3 kroky, ktoré zvládnete aj bez programátora:
+1️⃣ Aktualizujte pluginy pravidelne, nie raz za rok
+2️⃣ Nepoužívané pluginy nielen vypnite, ale zmažte
+3️⃣ Plugin, ktorý autor roky neaktualizoval, nahraďte iným
 
-#marketing #agentura #freelancer """ + HT),
+👉 Skontrolujeme vaše pluginy aj PHP a bezpečne ich zaktualizujeme: https://ambidesign.eu
+
+Koľko pluginov máte na webe? Tipnite si a potom to skontrolujte 👇
+
+#wordpress #pluginy #bezpecnostwebu #webstranka """ + HT),
  S(24, "vianoce", ("Pokojné", "Vianoce", "prajeme", "Ďakujeme, že ste s nami.\nTím Ambi Design"), label="ambidesign.eu"),
- R(27, "sablona-alebo-na-mieru", ("Šablóna", "alebo", "na mieru?", "Aký web sa oplatí\nfirme v roku 2027"),
-   ["documents", "gear", "gauges"],
-   [L("Šablóna:", "rýchlo a lacnejšie."), L("Na mieru:", "presne podľa vašich zákazníkov."), L("Rozhoduje, čo má", "web pre vás robiť.")],
-   """Web zo šablóny alebo na mieru? 🧩
+ R(27, "ake-php-mate", ("Aké PHP", "máte", "na webe?", "Zistíte to za 30 sekúnd.\nUkážeme vám kde."),
+   ["magnifier", "server_php", "checklist"],
+   [L("WordPress: Nástroje", "→ Stav webu → Server."), L("Alebo v administrácii", "vášho hostingu."), L("8.2 a staršie?", "Treba prejsť na 8.4.")],
+   """Verziu PHP na svojom webe zistíte za 30 sekúnd a do 31. decembra by ste ju mali poznať. Potom PHP 8.2 stratí bezpečnostnú podporu.
 
-Šablóna je rýchla a lacnejšia, no často vyzerá ako stovky iných webov. Web na mieru stojí viac, ale je postavený okolo toho, čo potrebujú vaši zákazníci.
+Väčšina majiteľov webov netuší, na čom ich web beží. Hosting to sám neprepne a web vás neupozorní. Pritom stačí jedno kliknutie navyše.
 
-Ak plánujete nový web v roku 2027, začnite testom toho súčasného.
+Kde to nájdete:
+🔎 WordPress: Nástroje → Stav webu → Informácie → Server
+🔎 Hosting: v administrácii pri doméne, zvyčajne v časti PHP alebo Nastavenia webu
 
-👉 Test webu zadarmo: ambidesign.eu/test-webu
+Ak tam vidíte 8.2 alebo nižšie číslo, je čas na aktualizáciu. Vo videu je celý postup.
 
-Aký web máte vy? 👇
+👉 Chcete to mať z krku? Skontrolujeme a prepneme to za vás: https://ambidesign.eu
 
-#webstranka #wordpress #webdizajn """ + HT),
- R(28, "plan-2027", ("Marketing", "na 2027", "za hodinu", "Jednoduchý plán,\nktorý zvládnete aj sami"),
-   ["calendar", "checklist", "target"],
-   [L("Jeden hlavný cieľ", "na celý rok."), L("Dva kanály,", "nie päť."), L("Každý mesiac", "jedna kontrola čísel.")],
-   """Plán marketingu na rok 2027 za jednu hodinu? 🗓️
+Akú verziu ste našli? Napíšte číslo do komentára 👇
 
-Stačia tri veci: jeden jasný cieľ, dva kanály, ktoré zvládnete robiť pravidelne, a mesačná kontrola čísel. Zložitý plán, ktorý nikto nedodrží, vám nepomôže.
+#php #wordpress #webstranka #hosting """ + HT),
+ R(28, "5-hodin", ("5 hodín", "stačí", "hackerom.", "Toľko trvá, kým zneužijú\nnovú dieru vo WordPresse."),
+   ["clock", "warning", "shield"],
+   [L("Diera sa zverejní ráno.", "Útoky začnú poobede."), L("Medián do masového", "zneužitia: 5 hodín."), L("Automatické aktualizácie", "a firewall vás chránia.")],
+   """Útočníkom stačí 5 hodín od zverejnenia novej diery vo WordPresse, kým ju začnú hromadne zneužívať. To je medián podľa správy Patchstack za rok 2025.
 
-👉 ambidesign.eu
+Ráno sa objaví správa o zraniteľnosti v obľúbenom plugine. Poobede už roboty skúšajú tisíce webov. Nikto si váš web nevyberá ručne, stačí, že beží na starej verzii.
 
-Aký je váš hlavný cieľ na rok 2027? 👇
+Ako to skrátiť z dní na minúty:
+⚡ Zapnite automatické aktualizácie pre bezpečnostné záplaty
+🛡️ Používajte firewall (WAF) priamo na hostingu alebo cez plugin
+💾 Majte zálohu, ktorú viete obnoviť za pár minút
 
-#marketing #planovanie #2027 """ + HT),
- # ---------------- TÝŽDEŇ 4 (29.–31.12.): koniec roka
- R(29, "rozpocet-2027", ("Rozpočet", "na rok", "2027?", "Ako nastaviť rozpočet\nbez hádania"),
-   ["donut", "chart_up", "calendar"],
-   [L("Začnite od cieľa,", "nie od sumy."), L("Spočítajte,", "koľko stojí jeden zákazník."), L("Rozpočet rozdeľte", "podľa sezóny.")],
-   """Koľko dať na marketing v roku 2027? 💶
+👉 Skontrolujeme, ako je na tom váš web: https://ambidesign.eu
 
-Nezačínajte sumou, ktorá „nejako vyjde“. Začnite tým, koľko zákazníkov potrebujete a koľko vás jeden zákazník smie stáť. Z toho vyjde rozpočet, ktorý dáva zmysel.
+Aktualizujete web hneď, alebo raz za čas? 👇
 
-👉 ambidesign.eu
+#bezpecnostwebu #wordpress #hacker #webstranka """ + HT),
+ # ---------------- TÝŽDEŇ 4 (29.–31.12.): aktualizácie a správa webu, koniec roka
+ R(29, "zaloha-pred-updatom", ("Záloha", "pred", "updatom.", "Bezpečná aktualizácia\nwebu v 3 krokoch."),
+   ["documents", "update", "checklist"],
+   [L("1. Záloha webu", "aj databázy."), L("2. Test na kópii,", "až potom na živom webe."), L("3. Skontrolujte formuláre,", "košík a platby.")],
+   """Pred každou aktualizáciou webu urobte zálohu. Ak pri update niečo zlyhá, vrátite web späť za pár minút namiesto pár dní.
 
-Máte rozpočet na rok 2027 už hotový? 👇
+Najčastejší scenár, ktorý riešime: „Kliknul som Aktualizovať všetko a web je biely.“ Bez zálohy je to drahá oprava. So zálohou je to 5 minút.
 
-#marketing #rozpocet #reklama """ + HT),
+Bezpečná aktualizácia v 3 krokoch:
+1️⃣ Záloha súborov aj databázy (nie len jedného z nich)
+2️⃣ Aktualizácia najprv na kópii webu, až potom na živom
+3️⃣ Kontrola po aktualizácii: formuláre, košík, platby, mobil
+
+Platí to aj pre prechod z PHP 8.2 na novšiu verziu, ktorý treba stihnúť do 31.12.
+
+👉 Aktualizáciu a zálohy vám radi spravíme: https://ambidesign.eu
+
+Kedy ste naposledy zálohovali web? 👇
+
+#zaloha #wordpress #bezpecnostwebu #webstranka """ + HT),
  dict(id="2026-12-30_12-00_post-dakujeme-2026", at="2026-12-30T12:00:00+01:00", type="post",
       cover=("Ďakujeme", "za rok", "2026", "Za dôveru, spoluprácu\na každý zdieľaný príspevok"),
       label="Ambi Design · ambidesign.eu",
@@ -272,35 +300,41 @@ Za každý projekt, každú otázku v komentároch aj každé zdieľanie. Do nov
 👉 ambidesign.eu
 
 #ambidesign #dakujeme #2027 """ + HT),
- R(30, "newsletter-alebo-siete", ("Newsletter", "alebo", "siete?", "Kde máte zákazníkov\nnaozaj pod kontrolou"),
-   ["documents", "networks", "audience"],
-   [L("Sociálne siete:", "dosah určuje algoritmus."), L("Newsletter:", "kontakty patria vám."), L("Najlepšie:", "siete privedú, e-mail udrží.")],
-   """Newsletter alebo sociálne siete? 📧
+ R(30, "kto-sa-stara-o-web", ("Kto", "sa stará", "o web?", "Ak neviete odpovedať,\nnestará sa nikto."),
+   ["audience", "lock", "shield"],
+   [L("Web, na ktorý nikto", "nesiahne, starne."), L("Správa = aktualizácie,", "zálohy a kontrola."), L("Postaráme sa o to", "za vás.")],
+   """Ak neviete, kto sa stará o váš web, pravdepodobne sa o neho nestará nikto. A web bez správy starne rýchlejšie, než si myslíte.
 
-Na sociálnych sieťach o dosahu rozhoduje algoritmus. E-mailový zoznam patrí vám a zákazníkom sa ozvete, kedy chcete. Najlepšie fungujú spolu: siete privedú ľudí, e-mail ich udrží.
+Webstránku si väčšina firiem dá spraviť raz a potom na ňu roky nesiahne. Medzitým vychádzajú nové verzie PHP, pluginov aj WordPressu. Každá vynechaná aktualizácia je otvorené okno.
 
-👉 ambidesign.eu
+Čo patrí do pravidelnej správy webu:
+🔄 Aktualizácie WordPressu, pluginov a PHP
+💾 Automatické zálohy mimo hostingu
+🛡️ Kontrola bezpečnosti a funkčnosti formulárov
 
-Posielate zákazníkom newsletter? 👇
+👉 Správu webu prevezmeme za vás, od 59 € mesačne: https://ambidesign.eu
 
-#emailmarketing #newsletter #socialnesiete """ + HT),
+Kto sa stará o váš web? Vy, agentúra, alebo nikto? 👇
+
+#spravawebu #wordpress #bezpecnostwebu #webstranka """ + HT),
  S(31, "pf-2027", ("Šťastný", "nový rok", "2027", "Úspešný rok\na veľa spokojných zákazníkov"), label="ambidesign.eu"),
- R(31, "januar", ("3 veci", "na január", "pre váš web", "Začnite rok\nbez starostí"),
-   ["checklist", "calendar", "chart_up"],
-   [L("Pozrite čísla", "za celý rok 2026."), L("Opravte, čo", "brzdí dopyty."), L("Naplánujte", "prvú kampaň roka.")],
-   """3 veci, ktoré sa oplatí urobiť v januári 📌
+ R(31, "php-82-dnes-konci", ("PHP 8.2", "dnes", "končí.", "Posledný deň\nbezpečnostných záplat."),
+   ["calendar", "lock", "update"],
+   [L("Dnes je posledný deň", "podpory PHP 8.2."), L("Od 1. januára", "nové diery nikto neopraví."), L("Prechod na PHP 8.4", "urobíme v januári.")],
+   """Dnes končí bezpečnostná podpora PHP 8.2. Od zajtra už pre túto verziu nevyjde žiadna bezpečnostná oprava.
 
-1️⃣ Pozrite si čísla za rok 2026: odkiaľ prišli zákazníci.
-2️⃣ Opravte na webe to, čo brzdí dopyty.
-3️⃣ Naplánujte prvú kampaň roka, kým sú kliky lacnejšie.
+Ak ste prechod nestihli, nepanikárte. Web zajtra nespadne. Ale s každým týždňom pribúda rizika, preto ho nenechávajte na leto.
 
-S druhým bodom pomôže bezplatný test webu.
+Čo urobiť v prvom januárovom týždni:
+1️⃣ Zistite verziu PHP na hostingu
+2️⃣ Zálohujte web a databázu
+3️⃣ Prejdite na PHP 8.4 a otestujte web
 
-👉 Test webu zadarmo: ambidesign.eu/test-webu
+👉 Prechod na PHP 8.4 vám urobíme v januári: https://ambidesign.eu
 
-Šťastný nový rok! 🥂
+Šťastný a bezpečný nový rok 2027! 🥂 Stihli ste to? 👇
 
-#marketing #webstranka #2027 """ + HT),
+#php #wordpress #bezpecnostwebu #2027 """ + HT),
 ]
 
 CAROUSELS = {

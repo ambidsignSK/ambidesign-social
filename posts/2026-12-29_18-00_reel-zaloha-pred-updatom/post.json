@@ -1,0 +1,13 @@
+{
+  "publish_at": "2026-12-29T18:00:00+01:00",
+  "type": "reel",
+  "networks": [
+    "facebook",
+    "instagram"
+  ],
+  "caption": "Pred každou aktualizáciou webu urobte zálohu. Ak pri update niečo zlyhá, vrátite web späť za pár minút namiesto pár dní.\n\nNajčastejší scenár, ktorý riešime: „Kliknul som Aktualizovať všetko a web je biely.“ Bez zálohy je to drahá oprava. So zálohou je to 5 minút.\n\nBezpečná aktualizácia v 3 krokoch:\n1️⃣ Záloha súborov aj databázy (nie len jedného z nich)\n2️⃣ Aktualizácia najprv na kópii webu, až potom na živom\n3️⃣ Kontrola po aktualizácii: formuláre, košík, platby, mobil\n\nPlatí to aj pre prechod z PHP 8.2 na novšiu verziu, ktorý treba stihnúť do 31.12.\n\n👉 Aktualizáciu a zálohy vám radi spravíme: https://ambidesign.eu\n\nKedy ste naposledy zálohovali web? 👇\n\n#zaloha #wordpress #bezpecnostwebu #webstranka #malefirmy #podnikanie #slovensko",
+  "media": [
+    "reel.mp4"
+  ],
+  "cover_ms": 1000
+}

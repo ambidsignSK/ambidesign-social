@@ -1,0 +1,13 @@
+{
+  "publish_at": "2026-12-28T18:00:00+01:00",
+  "type": "reel",
+  "networks": [
+    "facebook",
+    "instagram"
+  ],
+  "caption": "Útočníkom stačí 5 hodín od zverejnenia novej diery vo WordPresse, kým ju začnú hromadne zneužívať. To je medián podľa správy Patchstack za rok 2025.\n\nRáno sa objaví správa o zraniteľnosti v obľúbenom plugine. Poobede už roboty skúšajú tisíce webov. Nikto si váš web nevyberá ručne, stačí, že beží na starej verzii.\n\nAko to skrátiť z dní na minúty:\n⚡ Zapnite automatické aktualizácie pre bezpečnostné záplaty\n🛡️ Používajte firewall (WAF) priamo na hostingu alebo cez plugin\n💾 Majte zálohu, ktorú viete obnoviť za pár minút\n\n👉 Skontrolujeme, ako je na tom váš web: https://ambidesign.eu\n\nAktualizujete web hneď, alebo raz za čas? 👇\n\n#bezpecnostwebu #wordpress #hacker #webstranka #malefirmy #podnikanie #slovensko",
+  "media": [
+    "reel.mp4"
+  ],
+  "cover_ms": 1000
+}

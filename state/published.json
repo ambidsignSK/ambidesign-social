@@ -1022,5 +1022,21 @@
       "ok": true,
       "url": "https://www.instagram.com/reel/DhLZAt1Jp5Z/"
     }
+  },
+  "2026-12-21_12-00_karusel-web-pred-2027": {
+    "facebook": {
+      "at": "2026-12-21T11:00:57.604042+00:00",
+      "attempts": 1,
+      "id": "377022798835905_122235629282494366",
+      "ok": true,
+      "url": "https://facebook.com/377022798835905_122235629282494366"
+    },
+    "instagram": {
+      "at": "2026-12-21T11:01:44.419038+00:00",
+      "attempts": 1,
+      "id": "18087333035348589",
+      "ok": true,
+      "url": "https://www.instagram.com/p/DhNUr2rmr9V/"
+    }
   }
 }

@@ -1038,5 +1038,21 @@
       "ok": true,
       "url": "https://www.instagram.com/p/DhNUr2rmr9V/"
     }
+  },
+  "2026-12-22_18-00_reel-php-82-konci": {
+    "facebook": {
+      "at": "2026-12-22T17:00:52.902668+00:00",
+      "attempts": 1,
+      "id": "122235766436494366",
+      "ok": true,
+      "url": "https://facebook.com/122235766436494366"
+    },
+    "instagram": {
+      "at": "2026-12-22T17:01:59.204367+00:00",
+      "attempts": 1,
+      "id": "18089768843352557",
+      "ok": true,
+      "url": "https://www.instagram.com/reel/DhQim0ABhuo/"
+    }
   }
 }

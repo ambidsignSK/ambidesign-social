@@ -1070,5 +1070,21 @@
       "ok": true,
       "url": "https://www.instagram.com/reel/DhTHZomTbLY/"
     }
+  },
+  "2026-12-24_11-00_story-vianoce": {
+    "facebook": {
+      "at": "2026-12-24T10:00:46.084034+00:00",
+      "attempts": 1,
+      "id": "2787961491619148",
+      "ok": true,
+      "url": "https://facebook.com/2787961491619148"
+    },
+    "instagram": {
+      "at": "2026-12-24T10:00:55.702056+00:00",
+      "attempts": 1,
+      "id": "18158384824535812",
+      "ok": true,
+      "url": "https://www.instagram.com/stories/ambidsign/4059133545595700327"
+    }
   }
 }

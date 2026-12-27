@@ -1,0 +1,13 @@
+{
+  "publish_at": "2027-01-27T18:00:00+01:00",
+  "type": "reel",
+  "networks": [
+    "facebook",
+    "instagram"
+  ],
+  "caption": "Spam z kontaktného formulára sa dá zastaviť bez toho, aby ste zákazníkov otravovali hľadaním semaforov na obrázkoch. Stačia neviditeľné ochrany.\n\nSpam posielajú roboty, ktoré automaticky vyplnia každý formulár, aký nájdu. Okrem otravy je to aj riziko: odkazy v takých správach vedú na podvodné stránky.\n\nČo pomáha:\n1️⃣ Skryté pole (honeypot), ktoré vyplní len robot\n2️⃣ Neviditeľná kontrola, napr. Cloudflare Turnstile\n3️⃣ Obmedzenie počtu odoslaní z jednej adresy\n\nSkutočný zákazník nič z toho nespozoruje.\n\n👉 Ochranu formulára vám nastavíme: https://ambidesign.eu/#kontakt\n\nKoľko spamu vám denne príde? Napíšte číslo 👇\n\n#web #spam #wordpress #malefirmy #podnikanie #slovensko",
+  "media": [
+    "reel.mp4"
+  ],
+  "cover_ms": 1000
+}

@@ -1,0 +1,13 @@
+{
+  "publish_at": "2027-01-13T18:00:00+01:00",
+  "type": "reel",
+  "networks": [
+    "facebook",
+    "instagram"
+  ],
+  "caption": "Zámok vedľa adresy webu znamená len šifrované spojenie, nie bezpečný web. Aj napadnutý web môže mať zámok.\n\nHTTPS chráni údaje na ceste medzi návštevníkom a serverom, napríklad heslo alebo číslo karty. Nepovie však nič o tom, či web nemá starý plugin, škodlivý kód alebo podvrhnuté presmerovanie.\n\nČo bezpečnosť webu naozaj robí:\n🔄 Aktualizovaný WordPress, pluginy a PHP\n💾 Pravidelná záloha mimo hostingu\n🔐 Silné prihlásenie s 2FA\n\n👉 Bezpečnosť webu vám skontrolujeme: https://ambidesign.eu/#kontakt\n\nMysleli ste si, že zámok stačí? Napíšte „áno“ alebo „nie“ 👇\n\n#bezpecnostwebu #https #wordpress #malefirmy #podnikanie #slovensko",
+  "media": [
+    "reel.mp4"
+  ],
+  "cover_ms": 1000
+}

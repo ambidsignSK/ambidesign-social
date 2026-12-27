@@ -1,0 +1,13 @@
+{
+  "publish_at": "2027-01-08T18:00:00+01:00",
+  "type": "reel",
+  "networks": [
+    "facebook",
+    "instagram"
+  ],
+  "caption": "Samotné heslo dnes web neochráni, dvojfaktorové prihlásenie áno. Zapnete ho za 5 minút a útočník s ukradnutým heslom sa ďalej nedostane.\n\nHeslá unikajú z iných služieb, kde ste ich niekedy použili. Útočníci ich potom automaticky skúšajú na tisícoch webov. S 2FA potrebuje aj kód z vášho mobilu, ktorý nemá.\n\nKde 2FA zapnúť:\n🔐 WordPress: bezpečnostný plugin, napr. Wordfence alebo WP 2FA\n🔐 Hosting a doména: v nastaveniach účtu\n🔐 E-mail a Meta Business: v nastaveniach zabezpečenia\n\n👉 Zabezpečenie webu vám nastavíme: https://ambidesign.eu/#kontakt\n\nMáte 2FA aspoň na jednom účte? Napíšte „mám“ alebo „nemám“ 👇\n\n#bezpecnostwebu #wordpress #2fa #malefirmy #podnikanie #slovensko",
+  "media": [
+    "reel.mp4"
+  ],
+  "cover_ms": 1000
+}

@@ -36,9 +36,9 @@ PLAN = [
 Vyzerá dôveryhodne: logo, odkaz na „Pravidlá komunity“ a tlačidlo „Odvolať sa“. Po kliknutí sa ocitnete na falošnej prihlasovacej stránke. Kto tam zadá heslo, môže prísť o stránku aj o reklamný účet s uloženou kartou.
 
 Ako podvod spoznáte za 10 sekúnd:
-1️⃣ Odosielateľ nie je z domény facebookmail.com ani meta.com
+1️⃣ Odosielateľ nie je z oficiálnej domény Mety (facebookmail.com, facebook.com, fb.com, meta.com, instagram.com)
 2️⃣ Tlačí na čas: „do 24 hodín“, „posledné upozornenie“
-3️⃣ Skutočné upozornenia nájdete v Meta Business Suite v časti Kvalita účtu
+3️⃣ E-mail nie je v zozname Centrum účtov → Heslo a zabezpečenie → Nedávne e-maily. Pozor, podvodníci vedia zneužiť aj pravú doménu, preto rozhoduje tento zoznam.
 
 👉 Máte podozrivý e-mail alebo už zablokovaný účet? Napíšte nám: {K}
 
@@ -51,7 +51,7 @@ Prišiel vám už taký e-mail? Napíšte do komentára „áno“ 👇
    [L("Ceny zobrazení", "v januári klesajú."), L("Ľudia však kupujú", "opatrnejšie."), L("Vyhrá jasná ponuka", "a správne cielenie.")],
    f"""Reklama na Facebooku a Instagrame je v januári výrazne lacnejšia ako v decembri. Lacnejšie zobrazenia však ešte neznamenajú viac objednávok.
 
-Podľa týždenného sledovania Gupta Media kleslo CPM na Mete zo 12,48 $ začiatkom decembra na zhruba 6,60 až 7 $ v januári. Firmy po Vianociach šetria a menej konkurencie znamená lacnejší priestor. Lenže aj zákazníci po sviatkoch kupujú opatrnejšie.
+Podľa týždenných dát agentúry Gupta Media klesla minulú sezónu cena za 1 000 zobrazení (CPM) na Mete z 12,48 $ začiatkom decembra 2025 na 6,59 až 6,99 $ v januárových týždňoch 2026. Ide o americké dáta jednej agentúry, no januárový pokles sa opakuje každý rok. Firmy po Vianociach šetria a menej konkurencie znamená lacnejší priestor. Lenže aj zákazníci po sviatkoch kupujú opatrnejšie.
 
 Ako využiť lacný január naplno:
 ✅ Dajte jasnú ponuku s termínom (napr. výpredaj do 31. 1.)
@@ -230,7 +230,7 @@ Veľa firiem má pocit, že „hosting zálohuje“. Často áno, ale len pár d
 
 Pravidlo 3-2-1, ktoré stačí aj malej firme:
 3️⃣ tri kópie webu
-2️⃣ na dvoch rôznych miestach
+2️⃣ na dvoch rôznych úložiskách
 1️⃣ jedna mimo hostingu, napr. v cloude
 
 A raz za štvrťrok si obnovu vyskúšajte. Neotestovaná záloha je len nádej.
@@ -252,7 +252,7 @@ Už vás poznajú, dôverujú vám a majú skúsenosť s doručením. Získať i
 2️⃣ Výpredaj s termínom alebo zľavu len pre nich
 3️⃣ Tip na produkt, ktorý sa hodí k tomu, čo kúpili
 
-Pozor na súhlas: píšte tým, ktorí s tým súhlasili, alebo svojim zákazníkom vždy s možnosťou odhlásenia.
+Pozor na súhlas: píšte tým, ktorí s tým súhlasili. Bez súhlasu môžete osloviť len svojich zákazníkov a len s ponukou podobných produktov, s možnosťou odhlásenia v každom e-maile.
 
 👉 E-mail aj kampaň vám pripravíme: {K}
 
@@ -305,7 +305,7 @@ Ktorý bod by ste chceli mať skontrolovaný ako prvý? Napíšte číslo 👇
    [L("Večné „posledné kusy“", "ľudia prehliadnu."), L("Falošný odpočet", "poškodí dôveru."), L("Skutočný termín", "predá a nenahnevá.")],
    f"""Skutočný termín konca výpredaja predá viac ako odpočet, ktorý sa každý deň vynuluje. Zákazníci falošnú urgenciu spoznajú a zapamätajú si ju.
 
-„Posledné kusy“ pri produkte, ktorý je na sklade celý rok, alebo časovač, ktorý po obnovení stránky beží odznova, vyzerajú ako trik. Falošné tvrdenia o obmedzenej ponuke navyše patria medzi nekalé obchodné praktiky.
+„Posledné kusy“ pri produkte, ktorý je na sklade celý rok, alebo časovač, ktorý po obnovení stránky beží odznova, vyzerajú ako trik. Nepravdivé tvrdenie, že ponuka platí len veľmi krátko, je navyše podľa zákona o ochrane spotrebiteľa nekalou obchodnou praktikou.
 
 Férová urgencia, ktorá funguje:
 ⏰ Presný dátum konca výpredaja, aj v reklame
@@ -339,12 +339,12 @@ Viete, odkiaľ sú pluginy na vašom webe? Napíšte „viem“ alebo „neviem�
    [L("PMax míňa tam,", "kde vidí najviac predajov."), L("Zľavnený tovar", "môže zostať bokom."), L("Výpredaj dajte", "do samostatnej kampane.")],
    f"""Ak výpredaj necháte na Performance Max bez úprav, rozpočet často minie na bestsellery a zľavnený tovar zostane bokom. Výpredaj potom beží, ale predáva sa to, čo by sa predalo aj tak.
 
-Performance Max sa učí z minulých predajov. Produkty, ktoré sa doteraz nepredávali, uprednostní málokedy, aj keď majú zľavu.
+Performance Max sa učí z minulých predajov. Produkty, ktoré sa doteraz predávali slabo, preto často dostanú menej priestoru, aj keď majú zľavu.
 
 Čo s tým:
 1️⃣ Výpredajové produkty dajte do samostatnej skupiny alebo kampane
 2️⃣ Nastavte jej vlastný rozpočet a termín konca
-3️⃣ Pridajte do feedu zľavnenú cenu, aby ju Google ukázal priamo v reklame
+3️⃣ Pridajte do feedu zľavnenú cenu (sale_price), aby ju Google mohol ukázať v reklame aj s prečiarknutou pôvodnou cenou
 
 👉 Výpredaj v Google Ads vám nastavíme: {K}
 

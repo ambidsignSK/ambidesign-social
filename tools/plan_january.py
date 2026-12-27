@@ -451,3 +451,88 @@ CAROUSELS = {
            ("Doména a\nformuláre", "Automatické predĺženie domény, formulár bez spamu.", "kontaktný e-mail, ktorý čítate.")],
    end=("Uložte si checklist", "Raz mesačne 15 minút a máte pokoj.", "Napíšte nám → ambidesign.eu")),
 }
+
+# ---------------- DOPLNENÉ 27.12.: vzdelávacie karusely (PHP, starý plugin, záloha)
+PLAN += [
+ C(6, "co-je-php", f"""PHP je jazyk, na ktorom beží váš WordPress. Keď jeho verzia zostarne, web prestane dostávať bezpečnostné opravy, aj keď navonok vyzerá v poriadku.
+
+Často sa nás pýtate, čo to vlastne je a prečo sa to musí aktualizovať. Tu je vysvetlenie bez technických slov. Potiahnite doprava 👉
+
+1️⃣ PHP je „motor“ webu. Beží na ňom celý WordPress a zhruba dve tretiny webov na svete
+2️⃣ Pri každom otvorení stránky ju PHP poskladá z obsahu a databázy
+3️⃣ Verziu PHP nastavuje hosting, nie WordPress
+4️⃣ Každá verzia dostáva opravy približne 4 roky. PHP 8.2 skončilo 31. 12. 2026
+5️⃣ Bez opráv zostávajú známe bezpečnostné diery otvorené
+
+📌 Uložte si to a pozrite, akú verziu PHP máte v administrácii hostingu.
+
+👉 Verziu PHP vám skontrolujeme a bezpečne aktualizujeme: {K}
+
+Viete, akú verziu PHP má váš web? Napíšte číslo alebo „neviem“ 👇
+
+#php #wordpress #bezpecnostwebu #malefirmy #podnikanie #slovensko"""),
+ C(15, "stary-plugin", f"""Neaktualizovaný plugin je najčastejšia cesta, ktorou sa útočník dostane do WordPressu. Stačí jeden zabudnutý doplnok a ohrozený je celý web aj údaje zákazníkov.
+
+Podľa výročnej správy Patchstack pribudlo v roku 2025 vo WordPresse 11 334 nových zraniteľností a 91 % z nich bolo v pluginoch. Pri najzneužívanejších začali hromadné útoky v mediáne len 5 hodín po zverejnení diery. Potiahnite doprava 👉
+
+Čo môže starý plugin spôsobiť:
+1️⃣ Otvorené dvere: dieru poznajú útočníci, opravu ste nenainštalovali
+2️⃣ Cudzí administrátor, ktorý prevezme web
+3️⃣ Škodlivý kód, presmerovania a varovanie „Nebezpečný web“
+4️⃣ Únik objednávok a kontaktov zákazníkov
+5️⃣ Pád webu po zmene PHP, keď starý plugin novú verziu nezvládne
+
+📌 Uložte si to a dnes otvorte Pluginy → Aktualizácie.
+
+👉 Aktualizácie vám urobíme a budeme ich strážiť: {K}
+
+Koľko pluginov čaká na vašom webe na aktualizáciu? Napíšte číslo 👇
+
+#wordpress #pluginy #bezpecnostwebu #malefirmy #podnikanie #slovensko"""),
+ C(22, "zaloha-ako-casto", f"""Záloha webu je jediná vec, ktorá vás po útoku alebo chybe vráti späť za pár hodín namiesto týždňov. Ako často ju robiť, závisí od toho, ako často sa váš web mení.
+
+Zálohu nepotrebujete, kým sa nič nestane. Potom je to jediné, na čom záleží. Potiahnite doprava 👉
+
+Prečo a ako často zálohovať:
+1️⃣ Po napadnutí je čistá záloha najrýchlejšia cesta späť
+2️⃣ Chyba pri úprave alebo aktualizácii sa stane každému, preto zálohujte pred každou aktualizáciou
+3️⃣ E-shop: denne, ideálne automaticky každú noc
+4️⃣ Web, ktorý meníte len občas: raz týždenne a po každej väčšej zmene
+5️⃣ Zálohy držte aspoň 30 dní, mimo hostingu, a raz za štvrťrok vyskúšajte obnovu
+
+📌 Uložte si to a pozrite, kedy vznikla vaša posledná záloha.
+
+👉 Automatické zálohy mimo hostingu vám nastavíme: {K}
+
+Kedy ste naposledy zálohovali web? Napíšte „dnes“, „tento mesiac“ alebo „neviem“ 👇
+
+#zaloha #wordpress #bezpecnostwebu #malefirmy #podnikanie #slovensko"""),
+]
+PLAN.sort(key=lambda x: x['id'])
+
+CAROUSELS.update({
+ "2027-01-06_12-00_karusel-co-je-php": dict(
+   cover=("Čo je", "PHP", "a načo je?", "Vysvetlené bez\ntechnických slov"),
+   slides=[("Motor\nwebu", "PHP je jazyk, na ktorom beží WordPress aj väčšina webov.", "beží na ňom asi 2 z 3 webov."),
+           ("Skladá\nstránku", "Pri každom otvorení poskladá stránku z obsahu a databázy.", "návštevník ho nevidí, ale bez neho web nejde."),
+           ("Beží na\nhostingu", "Verziu PHP nastavuje hosting, nie WordPress.", "nájdete ju v administrácii hostingu."),
+           ("Má dátum\nexpirácie", "Každá verzia dostáva opravy približne 4 roky.", "PHP 8.2 už opravy nedostáva."),
+           ("Stará\nverzia", "Bez opráv zostávajú známe diery otvorené.", "používajte PHP 8.3 alebo novšie.")],
+   end=("Viete, akú verziu PHP máte?", "Skontrolujeme ju a bezpečne aktualizujeme.", "Napíšte nám → ambidesign.eu")),
+ "2027-01-15_12-00_karusel-stary-plugin": dict(
+   cover=("Čo spraví", "starý", "plugin?", "5 vecí, ktoré hrozia\nneaktualizovanému webu"),
+   slides=[("Otvorené\ndvere", "Dieru poznajú útočníci, opravu ste nenainštalovali.", "91 % dier WordPressu je v pluginoch."),
+           ("Cudzí\nadmin", "Útočník si vytvorí vlastný účet a prevezme web.", "Používatelia → rola Administrátor."),
+           ("Škodlivý\nkód", "Web presmeruje návštevníkov na podvodné stránky.", "Google potom web označí za nebezpečný."),
+           ("Ukradnuté\núdaje", "Útočník sa dostane k objednávkam a kontaktom.", "únik treba často nahlásiť do 72 hodín."),
+           ("Pád\nwebu", "Starý plugin nezvládne novšie PHP a web spadne.", "pluginy aktualizujte pred zmenou PHP.")],
+   end=("Kedy ste naposledy aktualizovali?", "Aktualizácie vám urobíme a postrážime.", "Napíšte nám → ambidesign.eu")),
+ "2027-01-22_12-00_karusel-zaloha-ako-casto": dict(
+   cover=("Záloha", "webu:", "ako často?", "A prečo ju potrebujete\nskôr, než si myslíte"),
+   slides=[("Napadnutý\nweb", "Čistá záloha je najrýchlejšia cesta späť.", "web obnovíte za hodiny, nie týždne."),
+           ("Chyba pri\núprave", "Zlá aktualizácia či zmazaný obsah sa stane každému.", "zálohujte pred každou aktualizáciou."),
+           ("E-shop:\ndenne", "Každý deň pribúdajú objednávky a zákazníci.", "ideálne automaticky každú noc."),
+           ("Web:\ntýždenne", "Ak meníte obsah len občas, stačí raz týždenne.", "a navyše po každej väčšej zmene."),
+           ("Mimo\nhostingu", "Zálohy držte aspoň 30 dní a mimo servera.", "raz za štvrťrok vyskúšajte obnovu.")],
+   end=("Viete, kde je vaša záloha?", "Automatické zálohy vám nastavíme.", "Napíšte nám → ambidesign.eu")),
+})

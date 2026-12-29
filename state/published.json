@@ -1118,5 +1118,21 @@
       "ok": true,
       "url": "https://www.instagram.com/reel/Dhf_YUrSXeh/"
     }
+  },
+  "2026-12-29_18-00_reel-zaloha-pred-updatom": {
+    "facebook": {
+      "at": "2026-12-29T17:00:59.463032+00:00",
+      "attempts": 1,
+      "id": "122236792208494366",
+      "ok": true,
+      "url": "https://facebook.com/122236792208494366"
+    },
+    "instagram": {
+      "at": "2026-12-29T17:01:32.820933+00:00",
+      "attempts": 1,
+      "id": "17922950133468646",
+      "ok": true,
+      "url": "https://www.instagram.com/reel/DhikLqmRJ-q/"
+    }
   }
 }

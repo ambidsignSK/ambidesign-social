@@ -1134,5 +1134,21 @@
       "ok": true,
       "url": "https://www.instagram.com/reel/DhikLqmRJ-q/"
     }
+  },
+  "2026-12-30_12-00_post-dakujeme-2026": {
+    "facebook": {
+      "at": "2026-12-30T11:01:11.576034+00:00",
+      "attempts": 1,
+      "id": "377022798835905_122236903226494366",
+      "ok": true,
+      "url": "https://facebook.com/377022798835905_122236903226494366"
+    },
+    "instagram": {
+      "at": "2026-12-30T11:01:33.349792+00:00",
+      "attempts": 1,
+      "id": "17922520308263208",
+      "ok": true,
+      "url": "https://www.instagram.com/p/DhkfzUtjwPP/"
+    }
   }
 }

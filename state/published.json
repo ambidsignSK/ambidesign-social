@@ -1166,5 +1166,21 @@
       "ok": true,
       "url": "https://www.instagram.com/reel/DhlI-hZIyKP/"
     }
+  },
+  "2026-12-31_11-00_story-pf-2027": {
+    "facebook": {
+      "at": "2026-12-31T10:00:49.536373+00:00",
+      "attempts": 1,
+      "id": "4353818718086900",
+      "ok": true,
+      "url": "https://facebook.com/4353818718086900"
+    },
+    "instagram": {
+      "at": "2026-12-31T10:00:58.629394+00:00",
+      "attempts": 1,
+      "id": "18184358782454778",
+      "ok": true,
+      "url": "https://www.instagram.com/stories/ambidsign/4064207005174057081"
+    }
   }
 }

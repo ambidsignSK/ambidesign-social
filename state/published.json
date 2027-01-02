@@ -1198,5 +1198,21 @@
       "ok": true,
       "url": "https://www.instagram.com/reel/DhntxARSFjj/"
     }
+  },
+  "2027-01-02_18-00_reel-falosny-email-meta": {
+    "facebook": {
+      "at": "2027-01-02T17:00:51.849994+00:00",
+      "attempts": 1,
+      "id": "122237290388494366",
+      "ok": true,
+      "url": "https://facebook.com/122237290388494366"
+    },
+    "instagram": {
+      "at": "2027-01-02T17:01:34.958892+00:00",
+      "attempts": 1,
+      "id": "17925673563536103",
+      "ok": true,
+      "url": "https://www.instagram.com/reel/Dhs3WYCvKkS/"
+    }
   }
 }
